@@ -1,0 +1,44 @@
+======================================
+Pixi Environment Information
+======================================
+
+Generated:
+Thu Aug  6 03:53:35 CEST 2026
+
+Project directory:
+/home/jgurubalan/projects/space_station/Space Weather
+
+--------------------------------------
+Pixi
+--------------------------------------
+Executable:
+/home/jgurubalan/.pixi/bin/pixi
+
+Version:
+pixi 0.76.1
+
+Environment location:
+/home/jgurubalan/projects/space_station/Space Weather/.pixi/envs/default
+
+--------------------------------------
+Python
+--------------------------------------
+Executable:
+/home/jgurubalan/projects/space_station/Space Weather/.pixi/envs/default/bin/python
+
+Version:
+Python 3.13.14
+
+--------------------------------------
+Jupyter Kernel
+--------------------------------------
+Kernel name:
+pixi_space_weather
+
+Kernel directory:
+/home/jgurubalan/.local/share/jupyter/kernels/pixi_space_weather
+
+Kernel specification:
+/home/jgurubalan/.local/share/jupyter/kernels/pixi_space_weather/kernel.json
+
+======================================

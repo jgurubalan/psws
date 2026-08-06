@@ -1,0 +1,39 @@
+  
+
+  PA0RDT MINI WHIP ANTENNA
+  The Mini Whip Antenna Was Originally Published By PA0RDT.
+
+  Feel free to share it with fiends !
+    
+  Attribution NonCommercial ShareAlike
+  https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode
+
+  Order PCB Boards:
+  Mini Whip Antenna PCB
+  https://www.pcbway.com/project/shareproject/PA0RDT_Mini_Whip_Antenna_341d333c.html
+  
+  Mini Whip Bias-T
+  https://www.pcbway.com/project/shareproject/PA0RDT_Mini_Whip_Bias_T_393e782b.html
+
+  IN THE DOWNLOAD FOLDER:
+
+  The "Print This" PDF file is already mirrored ( for toner transfer method ) so there is no need to chnage or edit the images.
+  Just print it as it is, making sure you set the printer to print with no margins. 
+  Mini Whip Antenna PCB Board Size: 100.1 mm x 32.4 mm. Mini Whip Bias-T PCB Board Size: 30.1 mm x 42.1 mm.
+
+  In the "Print This" PDF file, you have two PCB boards of the Mini Whip Antenna and two of the Mini Whip Bias-T allong with the parts layout prints.
+    
+  Thank you and good luck building it !
+  
+  73, YO6DXE
+
+  ***
+
+  PARTLIST
+
+  See the attached Bill Of Materials Spreadsheet
+
+  ***
+
+  Copyright © DX Explorer | All rights reserved.
+

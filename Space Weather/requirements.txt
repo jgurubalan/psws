@@ -1,0 +1,8 @@
+requests
+pandas
+numpy
+matplotlib
+influxdb-client
+sqlalchemy
+jupyter
+requests
